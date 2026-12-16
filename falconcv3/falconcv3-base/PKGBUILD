@@ -1,0 +1,16 @@
+# The PICO Neo 3's system around Valve's userspace, on overpressure-base and sm8250-base: the preset that
+# enables the services it needs. Hardware support (display, audio, tracking, controllers) joins as it is ported.
+pkgname=falconcv3-base
+pkgver=2026.12.1
+pkgrel=1
+pkgdesc="PICO Neo 3 system: service preset"
+arch=(any)
+url="https://github.com/plyrthn/falconcv3"
+license=(Unlicense)
+depends=(systemd openssh)
+source=(50-falconcv3-base.preset)
+sha256sums=('79dc5ae754a84061bd28b1c151e858db3ad02428e717b1511a1384c1a4162651')
+
+package() {
+    install -Dm644 50-falconcv3-base.preset "$pkgdir/usr/lib/systemd/system-preset/50-falconcv3-base.preset"
+}

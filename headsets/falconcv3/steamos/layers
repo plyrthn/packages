@@ -1,0 +1,5 @@
+# The PICO Neo 3 Link layers, the most general first: Valve's Frame userspace on any headset, then the
+# Snapdragon XR2 (SM8250), then the Neo 3 itself.
+common
+sm8250
+falconcv3
