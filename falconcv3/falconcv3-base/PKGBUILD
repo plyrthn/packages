@@ -7,7 +7,7 @@ pkgdesc="PICO Neo 3 system: service preset"
 arch=(any)
 url="https://github.com/plyrthn/falconcv3"
 license=(Unlicense)
-depends=(systemd openssh)
+depends=(systemd)
 source=(50-falconcv3-base.preset)
 sha256sums=('79dc5ae754a84061bd28b1c151e858db3ad02428e717b1511a1384c1a4162651')
 
