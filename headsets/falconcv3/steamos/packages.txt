@@ -75,6 +75,8 @@ python
 # (pico4-xr); Valve's session for the PICO Neo 3 (pico4-session); the acceptance checks (pico4-checks)
 overpressure-common/overpressure-base
 overpressure-sm8250/sm8250-base
+# the OpenXR loader that Valve's SteamVR system layer links
+openxr
 overpressure-falconcv3/falconcv3-base
 
 # Project-built: Monado OpenXR runtime with the PICO Neo 3 head-tracking driver, and
