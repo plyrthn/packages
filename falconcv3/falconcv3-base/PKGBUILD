@@ -8,9 +8,13 @@ arch=(any)
 url="https://github.com/plyrthn/falconcv3"
 license=(Unlicense)
 depends=(systemd)
-source=(50-falconcv3-base.preset)
-sha256sums=('79dc5ae754a84061bd28b1c151e858db3ad02428e717b1511a1384c1a4162651')
+source=(50-falconcv3-base.preset openvrpaths.vrpath steamvr.vrsettings)
+sha256sums=('79dc5ae754a84061bd28b1c151e858db3ad02428e717b1511a1384c1a4162651'
+            '01cf5023cf41bb3be53e4c40652151c6b491dcee168b5d447ac192e2d7b680d9'
+            '46128469f7c76caa22312de3a40fda641293928afe03cbec496aee040ec2b55d')
 
 package() {
     install -Dm644 50-falconcv3-base.preset "$pkgdir/usr/lib/systemd/system-preset/50-falconcv3-base.preset"
+    install -Dm644 openvrpaths.vrpath "$pkgdir/usr/share/falconcv3/openvrpaths.vrpath"
+    install -Dm644 steamvr.vrsettings "$pkgdir/usr/share/falconcv3/steamvr.vrsettings"
 }
